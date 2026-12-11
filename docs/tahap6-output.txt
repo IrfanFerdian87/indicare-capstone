@@ -1,0 +1,82 @@
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Data Validation extension is not supported and will be removed
+  warn(msg)
+== 1. Tinjauan label: bisakah 'pergantian ont' dipulihkan? ==
+baris SYMPTOM 'pergantian ont': 836
+SYMPTOM-nya: <StringArray>
+['null | NON TECHNICAL | PERGANTIAN ONT HVC']
+Length: 1, dtype: str
+SUMMARY menyebut rusak/obsolete/mati: 181
+SUMMARY menyebut loyalty/premium/hvc: 256
+keduanya: 8
+tidak keduanya (mayoritas teks admin/pengukuran): 407
+KESIMPULAN: campuran — 22% rusak, 31% loyalty, 49% admin.
+Tidak bisa dipulihkan utuh jadi GANGGUAN; SYMPTOM-nya identik
+untuk semua, jadi tidak ada cara non-sirkular memisahkannya.
+Keputusan Tahap 3 (exclude) DIPERTAHANKAN.
+
+== 2. Tinjauan label: bisakah LOS dilabel ulang? ==
+SYMPTOM mengandung 'los': 0 baris (NOL).
+SUMMARY f_los=1: 918 -> {'NO_INTERNET': 908, 'INTERNET_LAMBAT': 5, 'GANGGUAN_PERANGKAT': 4, 'KONEKSI_TIDAK_STABIL': 1}
+KESIMPULAN: sinyal LOS hanya ada di SUMMARY, bukan SYMPTOM.
+Melabel dari SUMMARY = sirkular, dilarang. LOS tetap NO_INTERNET
+(kelas ini level gejala: LOS merah = internet mati; panduan
+NO_INTERNET sudah mencakup 'cek lampu di ONT/router').
+
+== 3. Tinjauan: pola 'internet mati total' (hanya f_no_internet) ==
+baris latih+tes berpola itu: 19 -> {'NO_INTERNET': 14, 'INTERNET_LAMBAT': 2, 'GANGGUAN_PERANGKAT': 2, 'KONEKSI_TIDAK_STABIL': 1}
+KESIMPULAN: hanya 19 baris — pola jarang, prediksi 0,36 itu
+hampir seri (near-tie), bukan salah label. Bot sudah benar
+menandai needs_follow_up (keyakinan < 0,50) dan bertanya lanjut.
+
+== 4. Tuning lanjutan (grid lebih lebar, fitur v2 sama) ==
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+best params: {'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'n_estimators': 300}
+best CV macro F1: 0.522 (v2 Tahap 5: 0,522)
+test accuracy: 0.6667 macro F1: 0.4892 weighted F1: 0.7134
+                      precision    recall  f1-score   support
+
+         NO_INTERNET     0.9375    0.6818    0.7895       352
+     INTERNET_LAMBAT     0.4615    0.7119    0.5600        59
+KONEKSI_TIDAK_STABIL     0.4167    0.3125    0.3571        16
+  GANGGUAN_PERANGKAT     0.1596    0.5769    0.2500        26
+
+            accuracy                         0.6667       453
+           macro avg     0.4938    0.5708    0.4892       453
+        weighted avg     0.8125    0.6667    0.7134       453
+
+confusion:
+[[240  37   2  73]
+ [  9  42   5   3]
+ [  2   6   5   3]
+ [  5   6   0  15]]
+
+== 5. Uji 9 keluhan natural (setting terbaik grid lebar) ==
+  [OK ] [GANGGUAN_PERANGKAT 0.32] (harusnya GANGGUAN_PERANGKAT) 'perangkat saya sudah usang apakah bisa diperbarui'
+  [OK ] [GANGGUAN_PERANGKAT 0.32] (harusnya GANGGUAN_PERANGKAT) 'modem saya sudah usang, apakah bisa ada pembaruan'
+  [OK ] [INTERNET_LAMBAT 0.65] (harusnya INTERNET_LAMBAT) 'wifi lemot banget buat nonton youtube'
+  [SALAH] [GANGGUAN_PERANGKAT 0.36] (harusnya NO_INTERNET) 'internet mati total tidak bisa browsing'
+  [OK ] [KONEKSI_TIDAK_STABIL 0.53] (harusnya KONEKSI_TIDAK_STABIL) 'internet putus nyambung terus'
+  [SALAH] [NO_INTERNET 0.94] (harusnya GANGGUAN_PERANGKAT) 'lampu LOS di modem merah'
+  [OK ] [GANGGUAN_PERANGKAT 0.57] (harusnya GANGGUAN_PERANGKAT) 'modem rusak tidak bisa nyala'
+  [OK ] [GANGGUAN_PERANGKAT 0.68] (harusnya GANGGUAN_PERANGKAT) 'minta ganti modem baru'
+  [OK ] [INTERNET_LAMBAT 0.86] (harusnya INTERNET_LAMBAT) 'internet lambat sudah lama'
+benar: 7/9 (v2 Tahap 5: 7/9)
+
+saved ml/models/random_forest_v2_tuned.pkl (kandidat v3 — dipakai hanya kalau hasil di atas lebih baik dari v2)

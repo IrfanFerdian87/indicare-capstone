@@ -1,0 +1,77 @@
+/usr/lib/python3/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Data Validation extension is not supported and will be removed
+  warn(msg)
+total rows 20650
+filtered CUSTOMER 2026 INTERNET: 3456
+label
+NO_INTERNET             1762
+LAINNYA_EXCLUDE         1018
+INTERNET_LAMBAT          294
+UNMAPPED_REVIEW          173
+GANGGUAN_PERANGKAT       132
+KONEKSI_TIDAK_STABIL      77
+Name: count, dtype: int64
+unmapped distinct symptoms: 46
+usable 4-class: 2265
+label
+NO_INTERNET             1762
+INTERNET_LAMBAT          294
+GANGGUAN_PERANGKAT       132
+KONEKSI_TIDAK_STABIL      77
+Name: count, dtype: int64
+
+customer_segment:
+ customer_segment
+PL-TSEL    2026
+RBS         205
+DPS          22
+DSS          10
+DGS           2
+Name: count, dtype: int64
+
+technology:
+ technology
+FIBER        2192
+COPPER         68
+UNKNOWN         4
+NON_FIBER       1
+Name: count, dtype: int64
+
+classification_flag:
+ classification_flag
+TECHNICAL        2256
+NON_NUMBERING       6
+UNKNOWN             2
+BILLING             1
+Name: count, dtype: int64
+
+reported_month:
+ reported_month
+6     586
+7     738
+8     386
+9     483
+10     72
+Name: count, dtype: int64
+
+feature means by label:
+                      f_no_internet  f_slow  ...  f_cable_physical  f_voice_issue
+label                                        ...                                 
+GANGGUAN_PERANGKAT            0.098   0.053  ...             0.091          0.015
+INTERNET_LAMBAT               0.105   0.446  ...             0.078          0.014
+KONEKSI_TIDAK_STABIL          0.078   0.169  ...             0.052          0.000
+NO_INTERNET                   0.048   0.002  ...             0.377          0.005
+
+[4 rows x 7 columns]
+
+feature overall means:
+f_no_internet       0.059
+f_slow              0.068
+f_unstable          0.079
+f_device            0.794
+f_los               0.405
+f_cable_physical    0.311
+f_voice_issue       0.006
+dtype: float64
+
+rows with all text features = 0: 267
+saved ml/data/processed/indicare_v1_features.csv rows: 2265 cols: ['incident_id', 'reported_month', 'customer_segment', 'technology', 'classification_flag', 'label', 'f_no_internet', 'f_slow', 'f_unstable', 'f_device', 'f_los', 'f_cable_physical', 'f_voice_issue']

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "note": "CONTOH — ganti dengan technicians.json asli (roster 28 teknisi, dibangun lewat ml/notebooks/06-build-technicians.py). File asli TIDAK masuk repo.",
+    "total": 2,
+    "per_sector": {
+      "1": 1,
+      "2": 0,
+      "3": 1
+    },
+    "aliases": {}
+  },
+  "technicians": [
+    {
+      "nama": "Teknisi Contoh",
+      "sektor": 3,
+      "no_telp": "081200000001"
+    },
+    {
+      "nama": "Teknisi Contoh 2",
+      "sektor": 1,
+      "no_telp": "081200000002"
+    }
+  ]
+}

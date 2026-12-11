@@ -1,0 +1,501 @@
+/usr/lib/python3/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Data Validation extension is not supported and will be removed
+  warn(msg)
+ROWS=20650 COLS=165
+COLUMNS:
+  0: 'INCIDENT' dtype=object missing=11282 missing_pct=54.6% nunique=9368
+  1: 'TTR CUSTOMER' dtype=object missing=18157 missing_pct=87.9% nunique=1825
+  2: 'SUMMARY' dtype=object missing=11282 missing_pct=54.6% nunique=9179
+  3: 'REPORTED DATE' dtype=datetime64[ns] missing=11283 missing_pct=54.6% nunique=9092
+  4: 'OWNER GROUP' dtype=object missing=11377 missing_pct=55.1% nunique=45
+  5: 'OWNER' dtype=object missing=20464 missing_pct=99.1% nunique=55
+  6: 'CUSTOMER SEGMENT' dtype=object missing=13674 missing_pct=66.2% nunique=12
+  7: 'SERVICE TYPE' dtype=object missing=13849 missing_pct=67.1% nunique=25
+  8: 'WITEL' dtype=object missing=11426 missing_pct=55.3% nunique=4
+  9: 'WORKZONE' dtype=object missing=11313 missing_pct=54.8% nunique=9
+  10: 'STATUS' dtype=object missing=11282 missing_pct=54.6% nunique=6
+  11: 'STATUS DATE' dtype=object missing=11316 missing_pct=54.8% nunique=9095
+  12: 'TICKET ID GAMAS' dtype=object missing=20221 missing_pct=97.9% nunique=36
+  13: 'REPORTED BY' dtype=object missing=11293 missing_pct=54.7% nunique=1361
+  14: 'CONTACT PHONE' dtype=object missing=14091 missing_pct=68.2% nunique=5322
+  15: 'CONTACT NAME' dtype=object missing=11662 missing_pct=56.5% nunique=5483
+  16: 'CONTACT EMAIL' dtype=object missing=20028 missing_pct=97.0% nunique=412
+  17: 'BOOKING DATE' dtype=datetime64[ns] missing=20173 missing_pct=97.7% nunique=303
+  18: 'DESCRIPTION ASSIGMENT' dtype=object missing=15941 missing_pct=77.2% nunique=3
+  19: 'REPORTED PRIORITY' dtype=object missing=20641 missing_pct=100.0% nunique=1
+  20: 'SOURCE TICKET' dtype=object missing=11285 missing_pct=54.6% nunique=3
+  21: 'SUBSIDIARY' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  22: 'EXTERNAL TICKET ID' dtype=object missing=14497 missing_pct=70.2% nunique=6150
+  23: 'CHANNEL' dtype=float64 missing=11318 missing_pct=54.8% nunique=28
+  24: 'CUSTOMER TYPE' dtype=object missing=14260 missing_pct=69.1% nunique=12
+  25: 'CLOSED BY' dtype=float64 missing=20615 missing_pct=99.8% nunique=7
+  26: 'CLOSED / REOPEN BY' dtype=object missing=20615 missing_pct=99.8% nunique=7
+  27: 'CUSTOMER ID' dtype=object missing=13735 missing_pct=66.5% nunique=5337
+  28: 'CUSTOMER NAME' dtype=object missing=13724 missing_pct=66.5% nunique=5115
+  29: 'SERVICE ID' dtype=object missing=13680 missing_pct=66.2% nunique=5779
+  30: 'SERVICE NO' dtype=object missing=13662 missing_pct=66.2% nunique=5605
+  31: 'SLG' dtype=object missing=20304 missing_pct=98.3% nunique=5
+  32: 'TECHNOLOGY' dtype=object missing=14063 missing_pct=68.1% nunique=5
+  33: 'LAPUL' dtype=float64 missing=15876 missing_pct=76.9% nunique=8
+  34: 'GAUL' dtype=float64 missing=11331 missing_pct=54.9% nunique=13
+  35: 'ONU RX' dtype=object missing=15901 missing_pct=77.0% nunique=589
+  36: 'PENDING REASON' dtype=object missing=20630 missing_pct=99.9% nunique=6
+  37: 'DATEMODIFIED' dtype=object missing=11315 missing_pct=54.8% nunique=8642
+  38: 'INCIDENT DOMAIN' dtype=object missing=20614 missing_pct=99.8% nunique=16
+  39: 'REGION' dtype=object missing=11426 missing_pct=55.3% nunique=1
+  40: 'SYMPTOM' dtype=object missing=11315 missing_pct=54.8% nunique=188
+  41: 'HIERARCHY PATH' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  42: 'SOLUTION' dtype=object missing=20531 missing_pct=99.4% nunique=19
+  43: 'DESCRIPTION ACTUAL SOLUTION' dtype=object missing=20509 missing_pct=99.3% nunique=35
+  44: 'KODE PRODUK' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  45: 'PERANGKAT' dtype=object missing=20556 missing_pct=99.5% nunique=92
+  46: 'TECHNICIAN' dtype=object missing=14686 missing_pct=71.1% nunique=135
+  47: 'DEVICE NAME' dtype=object missing=14174 missing_pct=68.6% nunique=3192
+  48: 'WORKLOG SUMMARY' dtype=object missing=19424 missing_pct=94.1% nunique=515
+  49: 'LAST UPDATE WORKLOG' dtype=object missing=19433 missing_pct=94.1% nunique=1217
+  50: 'CLASSIFICATION FLAG' dtype=object missing=11439 missing_pct=55.4% nunique=5
+  51: 'REALM' dtype=object missing=18902 missing_pct=91.5% nunique=10
+  52: 'RELATED TO GAMAS' dtype=object missing=11318 missing_pct=54.8% nunique=4
+  53: 'TSC RESULT' dtype=object missing=11316 missing_pct=54.8% nunique=5
+  54: 'SCC RESULT' dtype=object missing=20632 missing_pct=99.9% nunique=6
+  55: 'TTR AGENT' dtype=object missing=18157 missing_pct=87.9% nunique=4
+  56: 'TTR MITRA' dtype=object missing=18157 missing_pct=87.9% nunique=4
+  57: 'TTR NASIONAL' dtype=object missing=18157 missing_pct=87.9% nunique=664
+  58: 'TTR PENDING' dtype=object missing=18157 missing_pct=87.9% nunique=4
+  59: 'TTR REGION' dtype=object missing=18157 missing_pct=87.9% nunique=611
+  60: 'TTR WITEL' dtype=object missing=18157 missing_pct=87.9% nunique=612
+  61: 'TTR END TO END' dtype=object missing=18158 missing_pct=87.9% nunique=1825
+  62: 'NOTE' dtype=object missing=20602 missing_pct=99.8% nunique=17
+  63: 'GUARANTE STATUS' dtype=object missing=18823 missing_pct=91.2% nunique=3
+  64: 'RESOLVE DATE' dtype=datetime64[ns] missing=20589 missing_pct=99.7% nunique=61
+  65: 'SN ONT' dtype=object missing=16333 missing_pct=79.1% nunique=3558
+  66: 'TIPE ONT' dtype=object missing=17039 missing_pct=82.5% nunique=24
+  67: 'MANUFACTURE ONT' dtype=object missing=20645 missing_pct=100.0% nunique=4
+  68: 'IMPACTED SITE' dtype=object missing=20636 missing_pct=99.9% nunique=3
+  69: 'CAUSE' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  70: 'RESOLUTION' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  71: 'NOTES ESKALASI' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  72: 'RK INFORMATION' dtype=object missing=14488 missing_pct=70.2% nunique=309
+  73: 'EXTERNAL TICKET TIER 3' dtype=object missing=16048 missing_pct=77.7% nunique=4598
+  74: 'CUSTOMER CATEGORY' dtype=object missing=15330 missing_pct=74.2% nunique=3678
+  75: 'CLASSIFICATION PATH' dtype=object missing=11319 missing_pct=54.8% nunique=159
+  76: 'TERITORY NEAR END' dtype=object missing=20631 missing_pct=99.9% nunique=4
+  77: 'TERITORY FAR END' dtype=object missing=20630 missing_pct=99.9% nunique=4
+  78: 'URGENCY' dtype=object missing=13747 missing_pct=66.6% nunique=11
+  79: 'URGENCY DESCRIPTION' dtype=object missing=18140 missing_pct=87.8% nunique=6
+  80: 'Unnamed: 80' dtype=object missing=19685 missing_pct=95.3% nunique=509
+  81: 'Unnamed: 81' dtype=object missing=15140 missing_pct=73.3% nunique=687
+  82: 'SLA' dtype=object missing=11283 missing_pct=54.6% nunique=4692
+  83: 'TTR BERJALAN' dtype=float64 missing=11283 missing_pct=54.6% nunique=2361
+  84: 'Unnamed: 84' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  85: 'Unnamed: 85' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  86: 'TANGGAL SHARE' dtype=object missing=11781 missing_pct=57.1% nunique=169
+  87: 'SEKTOR' dtype=object missing=12598 missing_pct=61.0% nunique=6
+  88: 'NAMA TEKNISI' dtype=object missing=13215 missing_pct=64.0% nunique=44
+  89: 'NIK' dtype=object missing=13369 missing_pct=64.7% nunique=46
+  90: 'QC NPS' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  91: 'KENDALA AWAL' dtype=object missing=15908 missing_pct=77.0% nunique=2254
+  92: 'PERBAIKAN' dtype=object missing=16240 missing_pct=78.6% nunique=1949
+  93: 'SERVICE NO;' dtype=object missing=4 missing_pct=0.0% nunique=5600
+  94: 'REDAMAN' dtype=object missing=15934 missing_pct=77.2% nunique=716
+  95: 'STATUS.1' dtype=object missing=16304 missing_pct=79.0% nunique=30
+  96: 'CLID' dtype=object missing=18834 missing_pct=91.2% nunique=1543
+  97: 'TEMPLATE TICKET' dtype=object missing=11283 missing_pct=54.6% nunique=9367
+  98: 'TEKNISI GAUL' dtype=object missing=20583 missing_pct=99.7% nunique=29
+  99: 'TEMPLATE TICKET.1' dtype=object missing=12039 missing_pct=58.3% nunique=8611
+  100: 'ALAMAT' dtype=object missing=14757 missing_pct=71.5% nunique=4566
+  101: 'LINK SCC' dtype=object missing=14934 missing_pct=72.3% nunique=5716
+  102: 'Unnamed: 102' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  103: nan dtype=object missing=20648 missing_pct=100.0% nunique=2
+  104: 'Unnamed: 104' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  105: 'Unnamed: 105' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  106: 'Unnamed: 106' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  107: 'Unnamed: 107' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  108: 'Unnamed: 108' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  109: 'Unnamed: 109' dtype=float64 missing=20649 missing_pct=100.0% nunique=1
+  110: 'Unnamed: 110' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  111: 'Unnamed: 111' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  112: 'Unnamed: 112' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  113: 'Unnamed: 113' dtype=float64 missing=20649 missing_pct=100.0% nunique=1
+  114: 'Unnamed: 114' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  115: 'Unnamed: 115' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  116: 'Unnamed: 116' dtype=float64 missing=20649 missing_pct=100.0% nunique=1
+  117: 'Unnamed: 117' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  118: 'Unnamed: 118' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  119: 'Unnamed: 119' dtype=float64 missing=20649 missing_pct=100.0% nunique=1
+  120: 'Unnamed: 120' dtype=float64 missing=20649 missing_pct=100.0% nunique=1
+  121: 'Unnamed: 121' dtype=float64 missing=20649 missing_pct=100.0% nunique=1
+  122: 'Unnamed: 122' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  123: 'Unnamed: 123' dtype=datetime64[ns] missing=20649 missing_pct=100.0% nunique=1
+  124: 'Unnamed: 124' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  125: 'Unnamed: 125' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  126: 'Unnamed: 126' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  127: 'Unnamed: 127' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  128: 'Unnamed: 128' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  129: 'Unnamed: 129' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  130: 'Unnamed: 130' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  131: 'Unnamed: 131' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  132: 'Unnamed: 132' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  133: 'Unnamed: 133' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  134: 'Unnamed: 134' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  135: 'Unnamed: 135' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  136: 'Unnamed: 136' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  137: 'Unnamed: 137' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  138: 'Unnamed: 138' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  139: 'Unnamed: 139' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  140: 'Unnamed: 140' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  141: 'Unnamed: 141' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  142: 'Unnamed: 142' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  143: 'Unnamed: 143' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  144: 'Unnamed: 144' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  145: 'Unnamed: 145' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  146: 'Unnamed: 146' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  147: 'Unnamed: 147' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  148: 'Unnamed: 148' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  149: 'Unnamed: 149' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  150: 'Unnamed: 150' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  151: 'Unnamed: 151' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  152: 'Unnamed: 152' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  153: 'Unnamed: 153' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  154: 'Unnamed: 154' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  155: 'Unnamed: 155' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  156: 'Unnamed: 156' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  157: 'Unnamed: 157' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  158: 'Unnamed: 158' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  159: 'Unnamed: 159' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  160: 'Unnamed: 160' dtype=float64 missing=20649 missing_pct=100.0% nunique=1
+  161: 'Unnamed: 161' dtype=object missing=20649 missing_pct=100.0% nunique=1
+  162: 'Unnamed: 162' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  163: 'Unnamed: 163' dtype=float64 missing=20650 missing_pct=100.0% nunique=0
+  164: 'Unnamed: 164' dtype=object missing=20649 missing_pct=100.0% nunique=1
+
+--- REPORTED DATE ---
+parsed_ok: 9367 parse_fail: 11283
+min: 2024-08-12 14:04:10 max: 2026-10-08 10:59:51
+by year:
+ REPORTED DATE
+2024.0        1
+2025.0      349
+2026.0     9017
+NaN       11283
+Name: count, dtype: int64
+by month 2026:
+ REPORTED DATE
+1       15
+2       17
+3        6
+4       21
+5       29
+6     2598
+7     2716
+8     1723
+9     1540
+10     352
+Name: count, dtype: int64
+other years sample count: 350
+
+--- INCIDENT top 20 ---
+  'nan': 11282
+  'INC51943116': 1
+  'INC51943117': 1
+  'INC51943119': 1
+  'INC51943120': 1
+  'INC51943150': 1
+  'INC51943183': 1
+  'INC51943184': 1
+  'INC51929082': 1
+  'INC51943186': 1
+  'INC51943187': 1
+  'INC51943188': 1
+  'INC51943190': 1
+  'INC51943191': 1
+  'INC51943192': 1
+  'INC51943245': 1
+  'INC51943387': 1
+  'INC51943185': 1
+  'INC51929833': 1
+  'INC51930703': 1
+  nunique=9368 missing=11282
+
+--- STATUS top 20 ---
+  'nan': 11282
+  'CLOSED': 8715
+  'KENDALA': 629
+  'cLOSED': 8
+  'BACKEND': 8
+  'PENDING': 5
+  'ANALYSIS': 3
+  nunique=6 missing=11282
+
+--- OWNER GROUP top 20 ---
+  'nan': 11377
+  'TIF ASR FBB DISTRICT SOUTHERNJAKARTA': 3828
+  'TIF ED REGIONAL JAKARTA DAN BANTEN': 2234
+  'TIF FBB FFM DISTRICT JAKPUS': 1496
+  'TIF ASR NON FBB DISTRICT SOUTHERNJAKARTA': 623
+  'TIF ASR FBB AREA 2': 399
+  'ERM-RETENSI': 202
+  'TIF SURVEILLANCE AREA 2': 113
+  'TIF ASR FBB DISTRICT NORTHERNJAKARTA': 65
+  'TIER1_TENESA': 45
+  'TIF SPM ASR TELEPHONY': 38
+  'DIGISERVE ASSURANCE': 36
+  'TIF SPM DATIN': 26
+  'TIF AOMQ DISTRICT JAKPUS': 24
+  'TENESA SALTIK': 20
+  'TIER1-BDG-SLMSPTK': 20
+  'TIF CSO': 15
+  'TIF SPM WISH': 14
+  'TIER1PENDING_DWS': 11
+  'DDM-COMPLAIN HANDLING': 9
+  nunique=45 missing=11377
+
+--- CUSTOMER SEGMENT top 20 ---
+  'nan': 13674
+  'PL-TSEL': 5863
+  'RBS': 772
+  'DPS': 195
+  'DSS': 37
+  'DWS': 26
+  'TELKOM INFRACO': 26
+  'DGS': 22
+  'FTTH_OLO': 9
+  'TEL': 9
+  'REG': 9
+  'DCS': 6
+  'DES': 2
+  nunique=12 missing=13674
+
+--- SERVICE TYPE top 20 ---
+  'nan': 13849
+  'INTERNET': 5095
+  'IPTV': 730
+  'VOICE': 717
+  'ASTINET': 88
+  'WMSLITE': 27
+  'METRO-E': 27
+  'WIFI_AP': 19
+  'VPN IP': 16
+  'WIFI': 14
+  'SITE': 12
+  'NAS': 11
+  'INTERNET_OLO': 11
+  'MM_METRO_ETHERNET': 8
+  'MM_ASTINET': 7
+  'VPNIP': 5
+  'NON-NUMBERING': 4
+  'SIPTRUNK': 2
+  'ASTINet': 1
+  'DIGITAL_SPBU': 1
+  nunique=25 missing=13849
+
+--- WITEL top 20 ---
+  'nan': 11426
+  'JAKPUS': 9218
+  'JAKBAR': 3
+  'JAKSEL': 2
+  'JAKTIM': 1
+  nunique=4 missing=11426
+
+--- CHANNEL top 20 ---
+  'nan': 11318
+  '21.0': 4345
+  '44.0': 2272
+  '50.0': 1193
+  '71.0': 376
+  '28.0': 278
+  '86.0': 238
+  '73.0': 155
+  '10.0': 92
+  '68.0': 59
+  '27.0': 42
+  '74.0': 40
+  '87.0': 39
+  '36.0': 32
+  '83.0': 31
+  '119.0': 28
+  '118.0': 20
+  '72.0': 19
+  '56.0': 15
+  '11.0': 14
+  nunique=28 missing=11318
+
+--- SOURCE TICKET top 20 ---
+  'nan': 11285
+  'CUSTOMER': 5527
+  'PROACTIVE': 3776
+  'GAMAS': 62
+  nunique=3 missing=11285
+
+--- CLASSIFICATION FLAG top 20 ---
+  'nan': 11439
+  'TECHNICAL': 7446
+  'NON TECHNICAL': 1207
+  'NONTECHNICAL': 540
+  'BILLING': 9
+  'NON NUMBERING': 9
+  nunique=5 missing=11439
+
+--- INCIDENT DOMAIN top 20 ---
+  'nan': 20614
+  'TSEL - TELKOM - CRA ACTIVITY': 9
+  'FCR - CLOSED BY FCR': 9
+  'HSI - CUSTOMER - REQUEST MONITORING': 2
+  'GAMAS - FEEDER - PIHAK KETIGA (UTILITAS)': 2
+  'VOICE - CUSTOMER - CATUAN LISTRIK': 2
+  'DATIN - CUSTOMER - CPE MANAGED': 2
+  'Subsidiary - Telkom Akses (TA)': 1
+  'Other Domain': 1
+  'DATIN - TELKOM - MAINTENANCE WINDOW': 1
+  'FTTH for OLO - Optik Access Cut/Degradasi (Drop Core)': 1
+  'DATIN - CUSTOMER - REQUEST MONITORING': 1
+  'SIP_TRUNK - CUSTOMER - CPE MANAGED': 1
+  'VOICE - CUSTOMER - COPPER AKSES CUT (IKG)': 1
+  'TSEL - TELKOM - CANCEL TIKET': 1
+  'GAMAS - ODC - FORCE MAJEUR (BENCANA ALAM, KELAKAAN, LAINNYA)': 1
+  'HSI - TELKOM - COPPER AKSES DEGRADASI (IKG)': 1
+  nunique=16 missing=20614
+
+--- SYMPTOM top 20 ---
+  'nan': 11315
+  'null | TECHNICAL | Tidak Bisa Browsing - 2P / 3P Mati Total': 2022
+  'null | TECHNICAL | ACCESS - Kabel Terjuntai': 1482
+  'null | NON TECHNICAL | PERGANTIAN ONT HVC': 1096
+  'null | TECHNICAL | Predictive Internet Fisik': 1035
+  'null | | ACCESS - ODP / ODC Terbuka': 763
+  'null | TECHNICAL | Jaringan Tidak Layak - Fiber - Telepon mati/Tidak ada nada': 321
+  'null | TECHNICAL | Bisa Browsing - Lambat': 304
+  'null | TECHNICAL | PROACTIVE UNSPEC 2026': 266
+  'INTERNET | NONTECHNICAL | Percepatan Order Migrasi Paket': 231
+  'null | TECHNICAL | Jaringan Tdk Bisa Diukur - Telepon mati/Tidak ada nada': 103
+  'null | NONTECHNICAL | Permintaan Cabut APS Telp/Internet/USeeTV': 87
+  'null | NON TECHNICAL | Keluhan/kendala Project Penggantian ONT Obsolete': 77
+  'null | TECHNICAL | Tidak Bisa Browsing - Tidak Bisa Koneksi': 67
+  'null | TECHNICAL | Jaringan Tidak Layak - Non Fiber - Telepon mati/Tidak ada nada': 66
+  'null | TECHNICAL | Bisa Browsing (FISIK) - Lambat': 59
+  'null | TECHNICAL | Bisa Browsing (FISIK) - Intermitten / Putus-Putus': 58
+  'null | TECHNICAL | Mati Total Fisik': 56
+  'null | TECHNICAL | Perangkat Pelanggan - Petugas Diminta Datang': 54
+  'null | TECHNICAL | SQM Proactive Gamas Distribusi': 53
+  nunique=188 missing=11315
+
+--- CLASSIFICATION PATH top 20 ---
+  'nan': 11319
+  'A_INTERNET_001_001_002': 2034
+  'C_PROACTIVE_007_001_003': 1485
+  'Z_PERMINTAAN_044': 1095
+  'C_PROACTIVE_005_001': 1057
+  'C_PROACTIVE_007_001_001': 765
+  'A_VOICE_001_002_009': 324
+  'A_INTERNET_001_002_003': 304
+  'Z_PERMINTAAN_039': 278
+  'C_PROACTIVE_021': 267
+  'Z_PERMINTAAN_003': 122
+  'A_VOICE_001_005_009': 103
+  'Z_PERMINTAAN_027': 79
+  'A_VOICE_001_004_009': 68
+  'A_INTERNET_001_006': 58
+  'A_INTERNET_001_001_001': 58
+  'A_INTERNET_001_005': 56
+  'C_PROACTIVE_005_003_006': 53
+  'C_PROACTIVE_005_009': 51
+  'Z_PERMINTAAN_030': 51
+  nunique=159 missing=11319
+
+--- TEMPLATE TICKET top 20 ---
+  'nan': 11283
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943116\n📝 Summary  : [UNSPEC] [122510280832] Proactive underspec -28.24\n📞 Contact  : - / -\n🏢 Customer : ANDREAS RODRIVIANSA\n📂 Type     : -\n🛠️ Service  : 122510280832\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943117\n📝 Summary  : [UNSPEC] [122510283531] Proactive underspec -33.01\n📞 Contact  : - / -\n🏢 Customer : AGUNG LIUNARDI SUGIARTO\n📂 Type     : -\n🛠️ Service  : 122510283531\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943119\n📝 Summary  : [UNSPEC] [122510283753] Proactive underspec -31.55\n📞 Contact  : - / -\n🏢 Customer : Heriyanto\n📂 Type     : -\n🛠️ Service  : 122510283753\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943120\n📝 Summary  : [UNSPEC] [122510284679] Proactive underspec -28.86\n📞 Contact  : - / -\n🏢 Customer : RIO FAUZI SETIADIH\n📂 Type     : REGULER\n🛠️ Service  : 122510284679\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 10-Aug-2026 03:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943150\n📝 Summary  : [UNSPEC] [122510285778] Proactive underspec -27.21\n📞 Contact  : - / -\n🏢 Customer : SHOFIYANI\n📂 Type     : REGULER\n🛠️ Service  : 122510285778\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 10-Aug-2026 03:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943183\n📝 Summary  : [UNSPEC] [122510232667] Proactive underspec -27.95\n📞 Contact  : - / -\n🏢 Customer : LUSINA\n📂 Type     : -\n🛠️ Service  : 122510232667\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943184\n📝 Summary  : [UNSPEC] [122510238661] Proactive underspec -30.46\n📞 Contact  : - / -\n🏢 Customer : TAN BUDI SUSANTO\n📂 Type     : -\n🛠️ Service  : 122510238661\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎟️ TICKET INFO REGULER\n--------------------\n📌 Ticket   : INC51895360\n📝 Summary  : WAJIB DIISI MSISDN CONTACT PELANGGAN_ 08__id_pengukuran_ _1786083605936025_,_ hostname_olt_ _GPON12-D2-CID-3MBS_,_ ip_olt_ _172.24.194.200_,_ olt_tx_ _3.84_,_ olt_rx_ _-23.41_,_ onu_id_port_ _GPON12-D2-CID-3MBS pon 0_1_06_7_06_1_2522_,_ onu_tx_ _2.298_,_ onu_rx_ _-21.25_,_ details_mycx_ _ONLINE, UP-56320KB0, DOWN-168960KB0, Logic, Fiber, OK, -Teknologi _ Fiber -Rx Power _ -21.25 dBm OLT -Rx Power _ -23.41 dBm OLT -Hostname _ GPON12-D2-CID-3MBS -IP _ 172.24.194.200 -Port _ 1_6_7_6 -Type _\n📞 Contact  : EDU / 6281218577079\n🏢 Customer : E. NING EKO YULIATI\n📂 Type     : HVC_GOLD\n🛠️ Service  : 122510271870\n👨\u200d💻 Tech     : Fri Aug 07 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : DATIN URGENT': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943186\n📝 Summary  : [UNSPEC] [122510258765] Proactive underspec -27.21\n📞 Contact  : - / -\n🏢 Customer : LINGGA PRADITA\n📂 Type     : -\n🛠️ Service  : 122510258765\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943187\n📝 Summary  : [UNSPEC] [122510262583] Proactive underspec -30.46\n📞 Contact  : - / -\n🏢 Customer : KRIS NUGROHO\n📂 Type     : -\n🛠️ Service  : 122510262583\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943188\n📝 Summary  : [UNSPEC] [122510264417] Proactive underspec -27.21\n📞 Contact  : - / -\n🏢 Customer : TJHIN JIU LIE\n📂 Type     : -\n🛠️ Service  : 122510264417\n👨\u200d💻 Tech     : Mon Aug 10 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943190\n📝 Summary  : [UNSPEC] [122510265880] Proactive underspec -27.21\n📞 Contact  : - / -\n🏢 Customer : INNI UMMAIYAH\n📂 Type     : -\n🛠️ Service  : 122510265880\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943191\n📝 Summary  : [UNSPEC] [122510268723] Proactive underspec -30.97\n📞 Contact  : - / -\n🏢 Customer : DEBI YUNIKA\n📂 Type     : -\n🛠️ Service  : 122510268723\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943192\n📝 Summary  : [UNSPEC] [122510277077] Proactive underspec -29.58\n📞 Contact  : - / -\n🏢 Customer : DAVID CHANNES\n📂 Type     : HVC_GOLD\n🛠️ Service  : 122510277077\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 15:21': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943245\n📝 Summary  : [UNSPEC] [122510202950] Proactive underspec -30.97\n📞 Contact  : - / 6281316960706\n🏢 Customer : STEPEPARADA DARMAWAN\n📂 Type     : HVC_PLATINUM\n🛠️ Service  : 122510202950\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 09:26': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943387\n📝 Summary  : [UNSPEC] [122510202950] Proactive underspec -30.97\n📞 Contact  : - / 6281316960706\n🏢 Customer : STEPEPARADA DARMAWAN\n📂 Type     : HVC_PLATINUM\n🛠️ Service  : 122510202950\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 09:26': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943389\n📝 Summary  : [UNSPEC] [122510210550] Proactive underspec -27.45\n📞 Contact  : - / 6285100193095\n🏢 Customer : Tn OEY JAMES\n📂 Type     : HVC_PLATINUM\n🛠️ Service  : 122510210550\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 09:26': 1
+  '🎫 TICKET INFO SQM\n--------------------\n📌 Ticket   : INC51943185\n📝 Summary  : [UNSPEC] [122510243683] Proactive underspec -30.46\n📞 Contact  : - / -\n🏢 Customer : MARLINA FENI\n📂 Type     : -\n🛠️ Service  : 122510243683\n👨\u200d💻 Tech     : Sun Aug 09 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 07:21': 1
+  '⚠️ WARNING GAUL ⚠️\n🎟️ TICKET INFO REGULER\n--------------------\n📌 Ticket   : INC51929833\n📝 Summary  : 0216322812 _ NoIH _ inet tbb - Perlu pergantian ONT karena Obsolete _ HVCPel _ #CXDanantara_Nama Pelanggan_ Bapak Agung_CP_ 085733387031_Detail Case_ inet tbb, bantu restart not oke, minta didatangkan teknisi segera hari ini karena untuk kebutuhan resto, moban rekan urgent_Lapul_Gaul__Status Nomor di DSC_Active_Sub Status_ -_Status Pembayaran_Memiliki Tagihan_Type ONT (khusus muncul status ONT Obsolete)_ZTEG-F609_Capt lightshoot_ https___ibb.co.com_Xfq9YP7N_KATEGORI_ (pilih salah satu KATEGORI UR\n📞 Contact  : JONI STEAK / 6285733387031\n🏢 Customer : Tn JONI STEAK\n📂 Type     : HVC_GOLD\n🛠️ Service  : 122510208272\n👨\u200d💻 Tech     : Sat Aug 08 2026 00:00:00 GMT+0700 (Western Indonesia Time)\n⏰ Expected : 09-Aug-2026 03:42': 1
+  nunique=9367 missing=11283
+
+--- KENDALA AWAL top 20 ---
+  'nan': 15908
+  'PERGANTIAN ONT HVC': 1005
+  'GANTI ONT': 102
+  'Permintaan Cabut APS Telp/Internet/USeeTV': 63
+  'los': 48
+  'reti': 46
+  'UNSPEC PF 33': 45
+  'PERMINTAAN ': 41
+  'Percepatan Order Migrasi Paket': 34
+  'RETI': 31
+  'ont hang': 31
+  'PERMINTAAN': 31
+  'SEASON CITY': 22
+  'ONT HANG': 19
+  'reti ': 19
+  'OPENAN': 19
+  'LOS': 18
+  'MEDITERANIA': 18
+  'REDTI': 17
+  'Percepatan Order PDA': 15
+  nunique=2254 missing=15908
+
+--- DUPLICATES ---
+dup full rows: 11281
+dup INCIDENT: rows=9368 unique=9368 dup_extra=0
+dup TICKET ID GAMAS: rows=429 unique=36 dup_extra=393
+dup SERVICE NO: rows=6988 unique=5605 dup_extra=1383
+dup CUSTOMER ID: rows=6915 unique=5337 dup_extra=1578
+
+--- SUMMARY sample (first 10 non-null, truncated 120 chars) ---
+  [ TA ] aji / 62 812 19379483GANGGUAN][ SPBU34-11201] [BAST][ UPS] [ SN MA10699210110][ JL. JEMBATAN LIMA NO.133, Kodya J
+  [PERMINTAAN] [RBS] [INTERNET] [CHAT] [WA] 122510224324 / I PUTU CHRISTIAN DAVI A.T / KERENDANG SELATAN No.. KERENDANG JA
+  kuota orbit tidak masuk [C_KONTEN][PL-TSEL][PL-TSEL]
+  [PERMINTAAN] [RBS] [INDIBIZ] 122510268216/ NABIL OLS/ PUCUK 1 No.34 TANAH SEREAL JAKARTA BARAT., 11210 [Z_PERMINTAAN][RB
+  [PERMINTAAN][RBS][INDIBIZ] 122510268755 // LINA// TANAH SEREAL 14 No.57 TANAH SEREAL JAKARTA BARAT., 11210 [Z_PERMINTAAN
+  0216313288 Permintaan Cabut Fastel [Z_PERMINTAAN][RBS][RBS]
+  0216316002 Permintaan Cabut Fastel [Z_PERMINTAAN][RBS][RBS]
+  0216313295 Permintaan Cabut Fastel [Z_PERMINTAAN][RBS][RBS]
+  [PERMINTAAN] [RBS] (INDIHOME) [CHAT] [WA]122510201409 / YOSEPH KRISTANTO DJ / JEMBATAN METRO No.KIOS E/22 GLODOK JAKARTA
+  122510264725 - INDIBIZ - Permintaan Downgrade [Z_PERMINTAAN][RBS][RBS]
+
+--- SYMPTOM vs SUMMARY cross-check (top SYMPTOM) ---
+SYMPTOM
+NaN                                                                                  11315
+null | TECHNICAL | Tidak Bisa Browsing - 2P / 3P Mati Total                           2022
+null | TECHNICAL | ACCESS - Kabel Terjuntai                                           1482
+null | NON TECHNICAL | PERGANTIAN ONT HVC                                             1096
+null | TECHNICAL | Predictive Internet Fisik                                          1035
+null | | ACCESS - ODP / ODC Terbuka                                                    763
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Telepon mati/Tidak ada nada          321
+null | TECHNICAL | Bisa Browsing - Lambat                                              304
+null | TECHNICAL | PROACTIVE UNSPEC 2026                                               266
+INTERNET | NONTECHNICAL | Percepatan Order Migrasi Paket                               231
+null | TECHNICAL | Jaringan Tdk Bisa Diukur - Telepon mati/Tidak ada nada              103
+null | NONTECHNICAL | Permintaan Cabut APS Telp/Internet/USeeTV                         87
+null | NON TECHNICAL | Keluhan/kendala Project Penggantian ONT Obsolete                 77
+null | TECHNICAL | Tidak Bisa Browsing - Tidak Bisa Koneksi                             67
+null | TECHNICAL | Jaringan Tidak Layak - Non Fiber - Telepon mati/Tidak ada nada       66
+null | TECHNICAL | Bisa Browsing (FISIK) - Lambat                                       59
+null | TECHNICAL | Bisa Browsing (FISIK) - Intermitten / Putus-Putus                    58
+null | TECHNICAL | Mati Total Fisik                                                     56
+null | TECHNICAL | Perangkat Pelanggan - Petugas Diminta Datang                         54
+null | TECHNICAL | SQM Proactive Gamas Distribusi                                       53
+null | TECHNICAL | PROACTIVE UNDERSPEC                                                  51
+null | TECHNICAL | Jaringan Layak - Fiber - Telepon mati/Tidak ada nada                 50
+null | TECHNICAL | modem rusak                                                          47
+null | | Datin Connectivity Issue (Astinet, VPN IP, etc) - OBL                          39
+null | TECHNICAL | Jaringan Tdk Bisa Diukur - Tidak bisa memanggil                      35
+INTERNET | NONTECHNICAL | Percepatan Order PDA                                          35
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Tidak bisa memanggil                  32
+null | TECHNICAL | PROACTIVE MAINTENANCE ODP                                            32
+null | NONTECHNICAL | Percepatan Order Migrasi Paket                                    30
+null | TECHNICAL | AP Mati                                                              30
+Name: count, dtype: int64

@@ -1,0 +1,123 @@
+{
+  "model": "random_forest_v2",
+  "features": [
+    "f_no_internet",
+    "f_slow",
+    "f_unstable",
+    "f_device",
+    "f_los",
+    "f_cable_physical",
+    "f_voice_issue",
+    "f_device_old",
+    "f_device_replace",
+    "f_device_broken",
+    "f_no_signal",
+    "f_buffering",
+    "f_power"
+  ],
+  "n_train": 1812,
+  "n_test": 453,
+  "best_params": {
+    "class_weight": "balanced_subsample",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "n_estimators": 300
+  },
+  "best_cv_macro_f1": 0.522,
+  "v1_test": {
+    "accuracy": 0.5894,
+    "macro_f1": 0.4817,
+    "weighted_f1": 0.6835
+  },
+  "v2_test": {
+    "accuracy": 0.6667,
+    "macro_f1": 0.4892,
+    "weighted_f1": 0.7134
+  },
+  "tfidf_rf_test": {
+    "accuracy": 0.8698,
+    "macro_f1": 0.5659,
+    "weighted_f1": 0.8481
+  },
+  "v2_per_class": {
+    "NO_INTERNET": {
+      "precision": 0.9375,
+      "recall": 0.6818181818181818,
+      "f1-score": 0.7894736842105263,
+      "support": 352.0
+    },
+    "INTERNET_LAMBAT": {
+      "precision": 0.46153846153846156,
+      "recall": 0.711864406779661,
+      "f1-score": 0.56,
+      "support": 59.0
+    },
+    "KONEKSI_TIDAK_STABIL": {
+      "precision": 0.4166666666666667,
+      "recall": 0.3125,
+      "f1-score": 0.35714285714285715,
+      "support": 16.0
+    },
+    "GANGGUAN_PERANGKAT": {
+      "precision": 0.1595744680851064,
+      "recall": 0.5769230769230769,
+      "f1-score": 0.25,
+      "support": 26.0
+    },
+    "accuracy": 0.6666666666666666,
+    "macro avg": {
+      "precision": 0.4938198990725587,
+      "recall": 0.5707764163802299,
+      "f1-score": 0.4891541353383459,
+      "support": 453.0
+    },
+    "weighted avg": {
+      "precision": 0.8124643975003283,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7133532506763598,
+      "support": 453.0
+    }
+  },
+  "v2_confusion": [
+    [
+      240,
+      37,
+      2,
+      73
+    ],
+    [
+      9,
+      42,
+      5,
+      3
+    ],
+    [
+      2,
+      6,
+      5,
+      3
+    ],
+    [
+      5,
+      6,
+      0,
+      15
+    ]
+  ],
+  "feature_importances": {
+    "f_los": 0.2455,
+    "f_unstable": 0.2047,
+    "f_slow": 0.1735,
+    "f_cable_physical": 0.0907,
+    "f_device_broken": 0.0851,
+    "f_device_old": 0.066,
+    "f_device": 0.0481,
+    "f_device_replace": 0.0402,
+    "f_no_internet": 0.0259,
+    "f_no_signal": 0.0072,
+    "f_power": 0.0069,
+    "f_voice_issue": 0.0062,
+    "f_buffering": 0.0
+  }
+}

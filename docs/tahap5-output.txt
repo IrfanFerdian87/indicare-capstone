@@ -1,0 +1,134 @@
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Data Validation extension is not supported and will be removed
+  warn(msg)
+== 1. Rebuild dataset (filter sama seperti Tahap 3) ==
+usable 4-class: 2265
+{'NO_INTERNET': 1762, 'INTERNET_LAMBAT': 294, 'GANGGUAN_PERANGKAT': 132, 'KONEKSI_TIDAK_STABIL': 77}
+saved v2 features csv: 2265 rows
+
+== 2. Cakupan fitur baru (per label, %) ==
+                      f_device_old  f_device_replace  f_device_broken  f_no_signal  f_buffering  f_power
+label                                                                                                   
+GANGGUAN_PERANGKAT            32.6              31.1             22.0          1.5          0.0      0.8
+INTERNET_LAMBAT               44.2              16.3              2.7          0.0          0.3      0.0
+KONEKSI_TIDAK_STABIL          41.6              24.7              6.5          0.0          0.0      0.0
+NO_INTERNET                   45.1               9.9              0.3          0.0          0.0      2.0
+
+counts overall:
+{'f_device_old': 999, 'f_device_replace': 282, 'f_device_broken': 48, 'f_no_signal': 2, 'f_buffering': 1, 'f_power': 36}
+rows with all 13 text features = 0: 263 (v1 dulu: 267)
+
+train/test: 1812 / 453
+
+== 3. Analisis error model v1 (test set yang sama) ==
+v1 test accuracy: 0.5894 macro F1: 0.4817
+confusion (rows=true, cols=pred, urutan ['NO_INTERNET', 'INTERNET_LAMBAT', 'KONEKSI_TIDAK_STABIL', 'GANGGUAN_PERANGKAT'] ):
+[[213   2   4 133]
+ [  3  28   4  24]
+ [  0   1   6   9]
+ [  1   5   0  20]]
+baris test salah: 186 dari 453
+
+fitur baru pada baris SALAH vs BENAR (%):
+salah             False  True 
+f_device_old      0.453  0.403
+f_device_replace  0.127  0.124
+f_device_broken   0.015  0.027
+f_no_signal       0.000  0.000
+f_buffering       0.000  0.000
+f_power           0.019  0.027
+
+contoh SUMMARY baris salah (maks 8, tanpa PII — hanya teks keluhan):
+ - [gangguan] [rbs] [indibiz] 122510275416 // fit hub gajah mada // xx [a_internet][rbs]
+ - 6281296177074 _ 122510281534 _ inet tbc unocnfig_ notiket _ gold #cxdanantara__nama pelanggan _ ibu rosi_cp _ 6281296177
+ - 6281295285011_ 122510276835 _inetlos _gold_#cxdanantara_nama pelanggan _bp yohanes_cp _6281295285011_detail case _pelang
+ - 6281218633189_ 122510393840 _ tbc _ hvc gold_nama pelanggan _ bp riki _winarni alwi_cp _ 6281218633189_detail case _ ine
+ - 0216397322 _ 02163864624 122510201559 _ perlu pergantian ont karena obsolete _zteg-f609 _ hvc gold _ #cxdanantara_nama p
+ - 6282298226268 _ 122510260992 _ perlu pergantian ont karena obsolete _ f609 _ gold _ #cxdanantara_nama pelanggan _ wendy_
+ - internet mati dari pagi hari ini
+ - wajib diisi msisdn contact pelanggan_ 08989168299 _08989168299 _ 122510224183 _ inet tbc _ notiket _ gold _ #cxdanantara
+
+== 4. Latih v2: fitur v2 + GridSearchCV (f1_macro, 5-fold) ==
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/home/hatch/workspace/indicare/.venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+best params: {'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'n_estimators': 300}
+best CV macro F1 (train): 0.522
+v2 test accuracy: 0.6667 macro F1: 0.4892 weighted F1: 0.7134
+                      precision    recall  f1-score   support
+
+         NO_INTERNET     0.9375    0.6818    0.7895       352
+     INTERNET_LAMBAT     0.4615    0.7119    0.5600        59
+KONEKSI_TIDAK_STABIL     0.4167    0.3125    0.3571        16
+  GANGGUAN_PERANGKAT     0.1596    0.5769    0.2500        26
+
+            accuracy                         0.6667       453
+           macro avg     0.4938    0.5708    0.4892       453
+        weighted avg     0.8125    0.6667    0.7134       453
+
+confusion v2:
+[[240  37   2  73]
+ [  9  42   5   3]
+ [  2   6   5   3]
+ [  5   6   0  15]]
+
+== 5. Pembanding Model D: TF-IDF (1-2 gram, 800 fitur) + RF ==
+TF-IDF+RF test accuracy: 0.8698 macro F1: 0.5659 weighted F1: 0.8481
+                      precision    recall  f1-score   support
+
+         NO_INTERNET     0.8763    0.9858    0.9278       352
+     INTERNET_LAMBAT     0.9512    0.6610    0.7800        59
+KONEKSI_TIDAK_STABIL     0.6000    0.1875    0.2857        16
+  GANGGUAN_PERANGKAT     0.4545    0.1923    0.2703        26
+
+            accuracy                         0.8698       453
+           macro avg     0.7205    0.5067    0.5659       453
+        weighted avg     0.8521    0.8698    0.8481       453
+
+saved ml/models/random_forest_v2_tfidf.pkl (model + vectorizer)
+
+TF-IDF+RF pada keluhan nyata (label dipetakan via model.classes_):
+  [NO_INTERNET 0.77] 'perangkat saya sudah usang apakah bisa diperbarui'
+  [NO_INTERNET 0.75] 'modem saya sudah usang, apakah bisa ada pembaruan'
+  [NO_INTERNET 0.96] 'wifi lemot banget buat nonton youtube'
+  [NO_INTERNET 0.82] 'internet mati total tidak bisa browsing'
+  [NO_INTERNET 0.85] 'internet putus nyambung terus'
+  [NO_INTERNET 0.94] 'lampu LOS di modem merah'
+  [NO_INTERNET 0.46] 'modem rusak tidak bisa nyala'
+  [NO_INTERNET 0.74] 'minta ganti modem baru'
+  [INTERNET_LAMBAT 0.46] 'internet lambat sudah lama'
+CATATAN: TF-IDF terlihat bagus di test set (akurasi 0,87) tapi
+keluhan natural di atas kebanyakan salah — train/serve skew:
+SUMMARY historis berisi teks tiket sistem (kode, 'tbc', 'inet'),
+bukan keluhan natural pelanggan. Jadi TF-IDF TIDAK dipakai
+sebagai model produksi; model keyword v2 yang dipakai.
+
+== 6. Uji keluhan nyata (model keyword v2) ==
+  [GANGGUAN_PERANGKAT 0.32] 'perangkat saya sudah usang apakah bisa diperbarui'  fitur: ['f_device', 'f_device_old', 'f_device_replace']
+  [GANGGUAN_PERANGKAT 0.32] 'modem saya sudah usang, apakah bisa ada pembaruan'  fitur: ['f_device', 'f_device_old', 'f_device_replace']
+  [INTERNET_LAMBAT 0.65] 'wifi lemot banget buat nonton youtube'  fitur: ['f_slow', 'f_device']
+  [GANGGUAN_PERANGKAT 0.36] 'internet mati total tidak bisa browsing'  fitur: ['f_no_internet']
+  [KONEKSI_TIDAK_STABIL 0.53] 'internet putus nyambung terus'  fitur: ['f_unstable']
+  [NO_INTERNET 0.94] 'lampu LOS di modem merah'  fitur: ['f_device', 'f_los']
+  [GANGGUAN_PERANGKAT 0.57] 'modem rusak tidak bisa nyala'  fitur: ['f_no_internet', 'f_device', 'f_device_broken']
+  [GANGGUAN_PERANGKAT 0.68] 'minta ganti modem baru'  fitur: ['f_device', 'f_device_replace']
+  [INTERNET_LAMBAT 0.86] 'internet lambat sudah lama'  fitur: ['f_slow', 'f_device_old']
+
+== 7. Simpan model v2 ==
+saved ml/models/random_forest_v2.pkl
+feature importances v2: [('f_los', 0.2455), ('f_unstable', 0.2047), ('f_slow', 0.1735), ('f_cable_physical', 0.0907), ('f_device_broken', 0.0851), ('f_device_old', 0.066), ('f_device', 0.0481), ('f_device_replace', 0.0402), ('f_no_internet', 0.0259), ('f_no_signal', 0.0072), ('f_power', 0.0069), ('f_voice_issue', 0.0062), ('f_buffering', 0.0)]
+saved docs/tahap5-metrics.json

@@ -1,0 +1,36 @@
+# INDICARE — jangan commit data pelanggan (PII) ke repo ini.
+# Kalau `git status` menampilkan file di bawah, JANGAN `git add`.
+
+# --- Data pelanggan & teknisi (PII) ---
+*.xlsx
+*.xls
+backend/app/data/lookup_cideng.json
+backend/app/data/technicians.json
+backend/app/data/tickets.json
+backend/app/data/photos/
+daftar-no-internet-cideng.csv
+ml/data/master-clean.xlsx
+ml/data/raw/
+ml/data/processed/indicare_v2_features.csv
+# (v2 mentah berisi kolom summary_norm — pakai versi strip di ml/training/)
+
+# --- Arsip paket ---
+*.zip
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Flutter ---
+.dart_tool/
+build/
+*.apk
+*.aab
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

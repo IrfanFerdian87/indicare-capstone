@@ -1,0 +1,268 @@
+{
+  "dataset_rows": 2265,
+  "train_rows": 1812,
+  "test_rows": 453,
+  "test_size": 0.2,
+  "random_state": 42,
+  "cv_macro_f1_mean": 0.4761,
+  "cv_macro_f1_std": 0.0249,
+  "cv_macro_f1_folds": [
+    0.506,
+    0.4797,
+    0.4335,
+    0.4937,
+    0.4675
+  ],
+  "feature_importances": {
+    "f_los": 0.3029,
+    "f_unstable": 0.2745,
+    "f_slow": 0.2154,
+    "f_cable_physical": 0.1062,
+    "f_device": 0.0536,
+    "f_no_internet": 0.0352,
+    "f_voice_issue": 0.0122
+  },
+  "results": [
+    {
+      "name": "A. Utama \u2014 7 fitur, class_weight=balanced_subsample",
+      "features": [
+        "f_no_internet",
+        "f_slow",
+        "f_unstable",
+        "f_device",
+        "f_los",
+        "f_cable_physical",
+        "f_voice_issue"
+      ],
+      "class_weight": "balanced_subsample",
+      "accuracy": 0.5894,
+      "macro_f1": 0.4817,
+      "weighted_f1": 0.6835,
+      "report": {
+        "NO_INTERNET": {
+          "precision": 0.9815668202764977,
+          "recall": 0.6051136363636364,
+          "f1-score": 0.7486818980667839,
+          "support": 352.0
+        },
+        "INTERNET_LAMBAT": {
+          "precision": 0.7777777777777778,
+          "recall": 0.4745762711864407,
+          "f1-score": 0.5894736842105263,
+          "support": 59.0
+        },
+        "KONEKSI_TIDAK_STABIL": {
+          "precision": 0.42857142857142855,
+          "recall": 0.375,
+          "f1-score": 0.4,
+          "support": 16.0
+        },
+        "GANGGUAN_PERANGKAT": {
+          "precision": 0.10752688172043011,
+          "recall": 0.7692307692307693,
+          "f1-score": 0.18867924528301888,
+          "support": 26.0
+        },
+        "accuracy": 0.5894039735099338,
+        "macro avg": {
+          "precision": 0.5738607270865335,
+          "recall": 0.5559801691952115,
+          "f1-score": 0.48170870689008227,
+          "support": 453.0
+        },
+        "weighted avg": {
+          "precision": 0.8853272658015235,
+          "recall": 0.5894039735099338,
+          "f1-score": 0.683489262395778,
+          "support": 453.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          213,
+          2,
+          4,
+          133
+        ],
+        [
+          3,
+          28,
+          4,
+          24
+        ],
+        [
+          0,
+          1,
+          6,
+          9
+        ],
+        [
+          1,
+          5,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "name": "B. Ablasi \u2014 5 fitur kuat, class_weight=balanced_subsample",
+      "features": [
+        "f_no_internet",
+        "f_slow",
+        "f_unstable",
+        "f_los",
+        "f_cable_physical"
+      ],
+      "class_weight": "balanced_subsample",
+      "accuracy": 0.5894,
+      "macro_f1": 0.4779,
+      "weighted_f1": 0.6828,
+      "report": {
+        "NO_INTERNET": {
+          "precision": 0.9815668202764977,
+          "recall": 0.6051136363636364,
+          "f1-score": 0.7486818980667839,
+          "support": 352.0
+        },
+        "INTERNET_LAMBAT": {
+          "precision": 0.8666666666666667,
+          "recall": 0.4406779661016949,
+          "f1-score": 0.5842696629213483,
+          "support": 59.0
+        },
+        "KONEKSI_TIDAK_STABIL": {
+          "precision": 0.375,
+          "recall": 0.375,
+          "f1-score": 0.375,
+          "support": 16.0
+        },
+        "GANGGUAN_PERANGKAT": {
+          "precision": 0.11578947368421053,
+          "recall": 0.8461538461538461,
+          "f1-score": 0.2037037037037037,
+          "support": 26.0
+        },
+        "accuracy": 0.5894039735099338,
+        "macro avg": {
+          "precision": 0.5847557401568437,
+          "recall": 0.5667363621547944,
+          "f1-score": 0.47791381617295897,
+          "support": 453.0
+        },
+        "weighted avg": {
+          "precision": 0.8954864909193158,
+          "recall": 0.5894039735099338,
+          "f1-score": 0.6827908046979333,
+          "support": 453.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          213,
+          1,
+          5,
+          133
+        ],
+        [
+          3,
+          26,
+          5,
+          25
+        ],
+        [
+          0,
+          0,
+          6,
+          10
+        ],
+        [
+          1,
+          3,
+          0,
+          22
+        ]
+      ]
+    },
+    {
+      "name": "C. Pembanding \u2014 7 fitur, tanpa class_weight",
+      "features": [
+        "f_no_internet",
+        "f_slow",
+        "f_unstable",
+        "f_device",
+        "f_los",
+        "f_cable_physical",
+        "f_voice_issue"
+      ],
+      "class_weight": "None",
+      "accuracy": 0.8389,
+      "macro_f1": 0.4517,
+      "weighted_f1": 0.798,
+      "report": {
+        "NO_INTERNET": {
+          "precision": 0.847457627118644,
+          "recall": 0.9943181818181818,
+          "f1-score": 0.9150326797385621,
+          "support": 352.0
+        },
+        "INTERNET_LAMBAT": {
+          "precision": 0.8666666666666667,
+          "recall": 0.4406779661016949,
+          "f1-score": 0.5842696629213483,
+          "support": 59.0
+        },
+        "KONEKSI_TIDAK_STABIL": {
+          "precision": 0.4,
+          "recall": 0.25,
+          "f1-score": 0.3076923076923077,
+          "support": 16.0
+        },
+        "GANGGUAN_PERANGKAT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 26.0
+        },
+        "accuracy": 0.8388520971302428,
+        "macro avg": {
+          "precision": 0.5285310734463277,
+          "recall": 0.4212490369799692,
+          "f1-score": 0.4517486625880545,
+          "support": 453.0
+        },
+        "weighted avg": {
+          "precision": 0.7855152716977837,
+          "recall": 0.8388520971302428,
+          "f1-score": 0.797983422303334,
+          "support": 453.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          350,
+          0,
+          2,
+          0
+        ],
+        [
+          29,
+          26,
+          4,
+          0
+        ],
+        [
+          10,
+          2,
+          4,
+          0
+        ],
+        [
+          24,
+          2,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+SYMPTOM,count
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Telepon mati/Tidak ada nada,36
+null | NONTECHNICAL | Percepatan Order PDA,13
+null | TECHNICAL | Jaringan Layak - Fiber - Telepon mati/Tidak ada nada,10
+null | TECHNICAL | Jaringan Tidak Layak - Non Fiber - Telepon mati/Tidak ada nada,9
+INTERNET | NONTECHNICAL | Percepatan Order PDA,8
+null | TECHNICAL | Tidak Bisa Browsing,8
+null | TECHNICAL | Jaringan Tdk Bisa Diukur - Telepon mati/Tidak ada nada,8
+INTERNET | NONTECHNICAL | DEPOSIT,6
+null | TECHNICAL | Jaringan Layak - LiveTV tdk muncul,5
+null | TECHNICAL | Jaringan Layak - 4514 (LiveTV tdk muncul),4
+null | NONTECHNICAL | Pemintaan Isolir APS,4
+null | NONTECHNICAL | DEPOSIT,4
+null | TECHNICAL | Bisa Browsing,3
+null | TECHNICAL | Jaringan Tidak Layak - 4514 (LiveTV tdk muncul),3
+null | TECHNICAL | Bisa Browsing - Gangguan IP Publik,3
+null | TECHNICAL | Gangguan Pasca PSB < 60 Hr,3
+null | | Non Teknis - Faktur Pajak tidak terbit (namun sudah terdaftar),3
+null | TECHNICAL | Jaringan Tidak Layak - 1302 (loading 80%),3
+null | TECHNICAL | Jaringan Tidak Layak - 1901 (koneksi UTP antara Modem/HGW dan STB bermasalah),2
+null | TECHNICAL | Jaringan Layak - TVOD tdk muncul,2
+null | TECHNICAL | Jaringan Tidak Layak - LiveTV tdk muncul,2
+null | TECHNICAL | Jaringan Tidak Layak - 1305 (loading 10%),2
+INTERNET | TECHNICAL | Jaringan Tidak Layak - Fiber - Telepon mati/Tidak ada nada,1
+INTERNET | TECHNICAL | Jaringan Tidak Layak - Non Fiber - Telepon mati/Tidak ada nada,1
+null | BILLING | MOS : Tidak menerima Kode OTP,1
+INTERNET | | Nama SSID di aplikasi MyWifi.id Tidak Sesuai,1
+INTERNET | NONTECHNICAL | Penggantian ONT Pelanggan Highspeed,1
+INTERNET | NONTECHNICAL | Non Teknis - Tagihan tidak muncul,1
+null | TECHNICAL | Jaringan Layak - Fiber - Tidak bisa memanggil,1
+"null | NONTECHNICAL | Percepatan Order Mutasi : Balik Nama, Ganti Nomor dll",1
+null | TECHNICAL | Jaringan Layak - Non Fiber - Telepon mati/Tidak ada nada,1
+null | NONTECHNICAL | Kabel (KU/KR) terjuntai / tidak rapi,1
+"null | TECHNICAL | Jaringan Layak - Authentification failed, 70116206, gagal login",1
+null | TECHNICAL | Jaringan Layak - 1302 (loading 80%),1
+null | BILLING | Gagal login karna username dan password salah,1
+"null | NON TECHNICAL | Non Teknis - Update, Revisi EBS Invoice E-faktur",1
+null | NON TECHNICAL | Non Teknis - Faktur Pajak tidak terbit (namun sudah terdaftar),1
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Tidak dapat dipanggil,1
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Tidak bisa memanggil,1
+"null | | Non Teknis - Update, Revisi EBS Invoice E-faktur",1
+null | TECHNICAL | Bisa Browsing - Tidak Bisa ke Website Tertentu,1
+null | TECHNICAL | Bisa Browsing - Tidak Bisa Email,1
+null | | SSID muncul tetapi tidak bisa diakses,1
+"null | NONTECHNICAL | Sudah bayar tagihan , data payment belum terflagging",1
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Tidak bisa menghubungi/dihubungi nomor tertentu,1
+null | TECHNICAL | Jaringan Layak - 1305 (loading 10%),1

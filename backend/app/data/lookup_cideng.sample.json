@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "note": "CONTOH — file ini hanya supaya backend bisa jalan tanpa data asli. Ganti dengan lookup_cideng.json asli (dibangun dari master data lewat ml/notebooks/05-build-lookup-cideng.py) di laptop masing-masing. File asli TIDAK masuk repo (data pelanggan).",
+    "total_entries": 2,
+    "rule": "latest row per service_no"
+  },
+  "customers": {
+    "120000000001": {
+      "customer_name": "Pelanggan Contoh 1",
+      "alamat": "Jl Contoh No 1, Cideng",
+      "sektor": "SEKTOR 3",
+      "nama_teknisi": "Teknisi Contoh",
+      "sn_ont": "ZTEG00000000"
+    },
+    "120000000002": {
+      "customer_name": "Pelanggan Contoh 2",
+      "alamat": "Jl Contoh No 2, Cideng",
+      "sektor": "SEKTOR 1",
+      "nama_teknisi": "Teknisi Contoh",
+      "sn_ont": null
+    }
+  }
+}

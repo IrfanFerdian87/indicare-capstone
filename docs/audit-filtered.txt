@@ -1,0 +1,181 @@
+/usr/lib/python3/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Data Validation extension is not supported and will be removed
+  warn(msg)
+total rows 20650
+INCIDENT not null: 9368
+REPORTED DATE parsed in base: 9367 year2026: 9017
+base + year 2026: 9017
+SOURCE in b2026:
+ SOURCE TICKET
+CUSTOMER     5185
+PROACTIVE    3767
+GAMAS          62
+NaN             3
+Name: count, dtype: int64
+CUSTOMER + 2026: 5185
+SERVICE TYPE in cust:
+ SERVICE TYPE
+INTERNET             3456
+IPTV                  673
+VOICE                 666
+NaN                   175
+ASTINET                74
+WMSLITE                27
+METRO-E                27
+WIFI_AP                19
+VPN IP                 16
+INTERNET_OLO           11
+SITE                   11
+MM_METRO_ETHERNET       8
+MM_ASTINET              7
+WIFI                    4
+NON-NUMBERING           3
+Name: count, dtype: int64
+STATUS in cust:
+ STATUS
+CLOSED      4923
+KENDALA      246
+BACKEND        7
+PENDING        5
+ANALYSIS       3
+cLOSED         1
+Name: count, dtype: int64
+CLASSIFICATION FLAG in cust:
+ CLASSIFICATION FLAG
+TECHNICAL        3668
+NON TECHNICAL    1201
+NONTECHNICAL      210
+NaN                88
+BILLING             9
+NON NUMBERING       9
+Name: count, dtype: int64
+
+SYMPTOM top 30 in CUSTOMER 2026:
+SYMPTOM
+null | TECHNICAL | Tidak Bisa Browsing - 2P / 3P Mati Total                          2022
+null | NON TECHNICAL | PERGANTIAN ONT HVC                                            1096
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Telepon mati/Tidak ada nada         321
+null | TECHNICAL | Bisa Browsing - Lambat                                             304
+null | TECHNICAL | Jaringan Tdk Bisa Diukur - Telepon mati/Tidak ada nada             103
+null | NONTECHNICAL | Permintaan Cabut APS Telp/Internet/USeeTV                        87
+null | NON TECHNICAL | Keluhan/kendala Project Penggantian ONT Obsolete                77
+null | TECHNICAL | Tidak Bisa Browsing - Tidak Bisa Koneksi                            67
+null | TECHNICAL | Jaringan Tidak Layak - Non Fiber - Telepon mati/Tidak ada nada      66
+null | TECHNICAL | Bisa Browsing (FISIK) - Lambat                                      59
+null | TECHNICAL | Bisa Browsing (FISIK) - Intermitten / Putus-Putus                   58
+null | TECHNICAL | Mati Total Fisik                                                    56
+null | TECHNICAL | Perangkat Pelanggan - Petugas Diminta Datang                        54
+null | TECHNICAL | Jaringan Layak - Fiber - Telepon mati/Tidak ada nada                50
+null | TECHNICAL | modem rusak                                                         47
+null | | Datin Connectivity Issue (Astinet, VPN IP, etc) - OBL                         39
+null | TECHNICAL | Jaringan Tdk Bisa Diukur - Tidak bisa memanggil                     35
+null | TECHNICAL | Jaringan Tidak Layak - Fiber - Tidak bisa memanggil                 32
+null | NONTECHNICAL | Percepatan Order Migrasi Paket                                   30
+null | TECHNICAL | AP Mati                                                             30
+null | TECHNICAL | Bisa Browsing - Intermitten / Putus-Putus                           29
+null | TECHNICAL | Perangkat Pelanggan - Remote Rusak                                  27
+null | TECHNICAL | Perangkat Pelanggan - Sharing Koneksi LAN/WiFi                      25
+INTERNET | NONTECHNICAL | Percepatan Order Migrasi Paket                               24
+null | TECHNICAL | Monitoring                                                          21
+null | TECHNICAL | Perangkat Pelanggan - Pengecekan STB oleh Teknisi                   21
+null | TECHNICAL | Jaringan Tidak Layak - Non Fiber - Tidak bisa memanggil             20
+null | TECHNICAL | Mati Total Akses                                                    18
+null | NONTECHNICAL | Percepatan Order PDA                                             16
+null | NONTECHNICAL | INDIBIZ - Permintaan Upgrade                                     15
+Name: count, dtype: int64
+
+CLASSIFICATION PATH top 20 in CUSTOMER 2026:
+CLASSIFICATION PATH
+A_INTERNET_001_001_002    2033
+Z_PERMINTAAN_044          1095
+A_VOICE_001_002_009        324
+A_INTERNET_001_002_003     304
+A_VOICE_001_005_009        103
+Z_PERMINTAAN_003            90
+Z_PERMINTAAN_027            79
+A_VOICE_001_004_009         68
+A_INTERNET_001_001_001      58
+A_INTERNET_001_006          58
+A_INTERNET_001_005          56
+Z_PERMINTAAN_039            54
+A_VOICE_001_001_009         50
+A_INTERNET_001_003_003      48
+C_CONN_001_001_001          41
+C_SDWAN_001_042             39
+A_VOICE_001_005_004         35
+A_INTERNET_001_003_002      35
+A_VOICE_001_002_004         32
+Z_WIFI_ID2_001_001          30
+Name: count, dtype: int64
+
+KENDALA AWAL top 20 in CUSTOMER 2026:
+KENDALA AWAL
+NaN                                          1200
+PERGANTIAN ONT HVC                           1005
+GANTI ONT                                     102
+Permintaan Cabut APS Telp/Internet/USeeTV      63
+PERMINTAAN                                     41
+los                                            36
+Percepatan Order Migrasi Paket                 32
+PERMINTAAN                                     31
+ont hang                                       29
+UNSPEC PF 33                                   29
+SEASON CITY                                    21
+OPENAN                                         19
+ONT HANG                                       19
+reti                                           18
+MEDITERANIA                                    18
+Percepatan Order PDA                           15
+Los                                            14
+LOS                                            12
+ los                                           11
+RETI                                           11
+Name: count, dtype: int64
+
+Keyword hits in SYMPTOM (CUSTOMER 2026):
+  mati total: 2131
+  tidak bisa browsing / tidak bisa koneksi: 2122
+  lambat: 365
+  putus-putus / intermitten: 92
+  modem rusak / perangkat pelanggan / ont: 1590
+  kabel terjuntai / odp terbuka / fisik: 178
+  proactive / predictive / maintenance: 0
+  pergantian ont / permintaan / migrasi / cabut: 1289
+
+SUMMARY keyword hits in CUSTOMER 2026 (lowercase):
+  lambat: 190
+  putus: 198
+  mati total: 81
+  tidak bisa: 261
+  los: 1237
+  ont: 3858
+
+Missing in CUSTOMER 2026 for key cols:
+  SYMPTOM: missing 15/5185 = 0.3%
+  SUMMARY: missing 0/5185 = 0.0%
+  KENDALA AWAL: missing 1200/5185 = 23.1%
+  SERVICE TYPE: missing 175/5185 = 3.4%
+  CUSTOMER SEGMENT: missing 5/5185 = 0.1%
+  TECHNOLOGY: missing 341/5185 = 6.6%
+  ONU RX: missing 1120/5185 = 21.6%
+  REDAMAN: missing 1700/5185 = 32.8%
+
+WITEL in CUSTOMER 2026:
+ WITEL
+JAKPUS    5085
+NaN         99
+JAKSEL       1
+Name: count, dtype: int64
+
+REPORTED DATE month CUSTOMER 2026:
+ REPORTED DATE
+1       15
+2       14
+3        5
+4       15
+5       17
+6     1037
+7     1298
+8     1371
+9     1143
+10     270
+Name: count, dtype: int64
